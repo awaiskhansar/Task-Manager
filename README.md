@@ -68,6 +68,34 @@ TaskSync is built following the **Clean Architecture** patterns utilizing an **M
 
 ---
 
+## 📸 Guided Feature Gallery
+
+### 📱 1. Clean Task Dashboard & Control Hub
+The primary application interface presents users with daily focusing strategies. It coordinates fluid card lists, priority level labels, task description fields, category filter chip options, and real-time computation of completion metrics via material circular indicators.
+<p align="center">
+  <img src="app/src/test/screenshots/task_dashboard.png" width="400" alt="Task Dashboard Screen" />
+</p>
+
+### ⚙️ 2. Real-Time Sync Console Dashboard
+Control database status, WebSocket connectivity states, manual sync tasks, and simulation of mock network push events. It contains active details derived directly from Kotlin Multiplatform (KMP) shared modules.
+<p align="center">
+  <img src="app/src/test/screenshots/sync_console.png" width="400" alt="Sync Settings Console" />
+</p>
+
+### 📁 3. Interactive Auditing Timeline Logs
+Track and filter database modifications dynamically using colorful, structured timelines that detail sync transactions, background event types, actor descriptions, and precise entry timestamps.
+<p align="center">
+  <img src="app/src/test/screenshots/sync_audit_logs.png" width="400" alt="Telemetry Audits Logger Timeline" />
+</p>
+
+### 🔔 4. Floating Notification Banner Header
+Animated overlay cards pop up gracefully at the top of the viewport when real-time push messages are intercepted, showing real-time feedback of peer actions.
+<p align="center">
+  <img src="app/src/test/screenshots/notification_banner.png" width="450" alt="Co-Worker Activity Push Notification Alert Banner" />
+</p>
+
+---
+
 ## 📂 Codebase Directory Layout
 
 ```bash
